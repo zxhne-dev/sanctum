@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SANCTUM — Izometryczny Roguelike Shooter</title>
+  </head>
+  <body>
+    <div id="app"></div>
+    <div id="damage-flash"></div>
+
+    <div id="loading-screen" class="overlay">
+      <div class="panel">
+        <h1>SANCTUM</h1>
+        <p id="loading-text">Ładowanie modeli PBR, tekstur i fizyki Jolt...</p>
+        <div class="bar-track"><div id="loading-bar" class="bar-fill"></div></div>
+      </div>
+    </div>
+
+    <div id="hud" class="hidden">
+      <div class="hud-top">
+        <div class="stat-box">
+          <div class="label">ZDROWIE</div>
+          <div class="bar-track hp-track"><div id="hp-bar" class="bar-fill hp-fill"></div></div>
+          <div id="hp-text" class="sub">100 / 100</div>
+        </div>
+
+        <div class="center-stack">
+          <div class="stat-box center-box">
+            <div class="wave-title" id="wave-text">FALA 1</div>
+            <div class="sub" id="stats-text">Pokonani: 0 • Czas: 00:00</div>
+          </div>
+          <div id="unlock-toast" class="unlock-toast hidden"></div>
+        </div>
+
+        <div class="stat-box">
+          <div class="label">POZIOM <span id="lvl-text">1</span></div>
+          <div class="bar-track xp-track"><div id="xp-bar" class="bar-fill xp-fill"></div></div>
+          <div id="dash-text" class="sub">UNIK [SPACJA]: GOTOWY</div>
+          <div id="rocket-text" class="sub skill-locked">RAKIETA [E]: ZABLOKOWANA (POZ. 10)</div>
+        </div>
+      </div>
+
+      <div id="boss-hud" class="boss-hud hidden">
+        <div class="boss-title-row">
+          <span id="boss-name">VORATH — KRÓL ROZDARCIA</span>
+          <span id="boss-phase">FAZA I</span>
+        </div>
+        <div class="boss-bar-track"><div id="boss-bar" class="boss-bar-fill"></div></div>
+      </div>
+
+      <div class="hud-bottom">
+        <div class="stat-box ammo-box">
+          <div class="label">KARABIN LASEROWY — <span id="ammo-text">14 / 14</span></div>
+          <div class="bar-track ammo-track"><div id="ammo-bar" class="bar-fill ammo-fill"></div></div>
+          <div id="reload-text" class="sub">[R] PRZEŁADUJ</div>
+        </div>
+        <div class="controls-hint">
+          WASD: Ruch • Mysz: Celowanie • LPM: Strzał • PPM: Parowanie • E + LPM: Rakieta (Poz. 10) • R: Przeładuj • Spacja: Unik
+        </div>
+      </div>
+    </div>
+
+    <div id="upgrade-screen" class="overlay hidden">
+      <div class="panel wide">
+        <h2>AWANS! WYBIERZ ULEPSZENIE</h2>
+        <p class="subtitle">Wybierz jeden moduł bojowy, aby przetrwać kolejną falę</p>
+        <div id="upgrade-cards" class="cards"></div>
+      </div>
+    </div>
+
+    <div id="victory-screen" class="overlay hidden">
+      <div class="panel">
+        <h1>ZWYCIĘSTWO!</h1>
+        <p id="victory-stats" class="subtitle"></p>
+        <button id="continue-btn" class="btn-primary">GRAJ DALEJ</button>
+        <button id="victory-restart-btn" class="btn-primary">ZAGRAJ OD NOWA</button>
+      </div>
+    </div>
+
+    <div id="gameover-screen" class="overlay hidden">
+      <div class="panel">
+        <h1 class="danger">POLEGŁEŚ</h1>
+        <p id="gameover-stats" class="subtitle"></p>
+        <button id="restart-btn" class="btn-primary">ZAGRAJ PONOWNIE</button>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
