@@ -1,0 +1,5 @@
+Licencja: CC0 1.0 (domena publiczna), podpis nie jest wymagany.
+Zrodlo: https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+- warfork-cc0 (Team Forbidden): bron, przedmioty, menu, kroki, glos gracza, muzyka fvi-Chronos
+- Micro Pack - Organic Wooshes (Benjamin Burnes): swisty
+Pliki zostaly przyciete, nalozone warstwami i przestrojone (scripts/build_sfx.py).
